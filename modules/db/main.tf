@@ -7,7 +7,7 @@ resource "aws_db_instance" "this" {
   allocated_storage    = 20
   storage_type         = "gp2"
   engine               = "mysql"
-  engine_version       = "8.0.43"
+  engine_version       = "8.4.6"
   instance_class       = var.instance_class
   db_name              = var.db_name
   username             = var.db_username
